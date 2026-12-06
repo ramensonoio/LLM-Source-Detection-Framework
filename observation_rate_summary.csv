@@ -1,0 +1,4 @@
+requested_rate,requested_percentage,total_cases,valid_cases,excluded_cases,mean_realized_percentage,topological_accuracy,topological_top3,topological_distance,topological_rank,temporal_accuracy,temporal_top3,temporal_distance,temporal_rank
+0.3,30,100,58,42,27.4,5.17,17.24,1.948,6.017,34.48,82.76,1.379,2.207
+0.5,50,100,79,21,50.78,7.59,22.78,1.709,5.646,59.49,89.87,0.873,1.759
+0.7,70,100,79,21,62.0,5.06,24.05,1.595,5.506,60.76,93.67,0.772,1.608

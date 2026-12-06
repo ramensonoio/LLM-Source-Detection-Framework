@@ -1,0 +1,4 @@
+rate,paired_cases,mean_realized_rate,topological_accuracy,topological_top3,topological_distance,topological_rank,temporal_accuracy,temporal_top3,temporal_distance,temporal_rank
+30,58,31.72,5.17,17.24,1.948,6.017,34.48,82.76,1.379,2.207
+50,58,53.93,10.34,25.86,1.741,5.759,70.69,89.66,0.638,1.638
+70,58,70.7,6.9,25.86,1.603,5.655,68.97,94.83,0.569,1.466
